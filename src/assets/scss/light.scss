@@ -1,0 +1,27 @@
+html.light:root {
+  color-scheme: light;
+  --vv-bg-color: #ffffff; // 背景色f2f5f9
+  --vv-border-color: #f2f5f9; // 边框色
+  --vv-text-size: 16px; // 文字大小
+  --vv-icon-size: 20px; // 图标大小
+  --vv-text-color: var(--el-text-color-primary); // 文字色
+  --vv-text-active-color: #5584ff; // 选中色
+  --vv-shadow-color: rgba(23, 60, 156, 0.24); // 阴影色
+  --video-button: #9ac5fa;
+  --video-button-active: #67a8f7;
+  --vv-head-bg-color: #5584ff; // 头部背景色
+  --vv-head-bg-active-color: #ffffff; // 头部背景选中色
+  --vv-head-text-color: #92a0c8; // 头部文字色
+  --vv-head-text-active-color: #5584ff; // 头部文字选中色
+  --vv-head-logo-text-color: #333333; // 头部logo文字色
+
+  --vv-menu-bg-color: #ffffff; // 菜单背景色
+  --vv-menu-bg-active-color: rgba(210, 231, 255, 0.5); // 菜单背景选中色
+  --vv-menu-text-color: #92a0c8; // 菜单文字选中色
+  --vv-menu-text-active-color: #5584ff; // 菜单文字选中色
+  --vv-menu-border-color: #f3f5fb; // 菜单边框色
+  --vv-menu-border-active-color: #2d78ff; // 菜单边框选中色
+
+  --video-tool-border: rgba(23, 60, 156, 0.24);
+  --video-tool-limit: rgba(123, 180, 248, 0.3);
+}

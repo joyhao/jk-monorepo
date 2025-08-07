@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="0" height="0" style="display:none;"><symbol viewBox="0 0 20 20" id="jk-video-icon-start">
+    <title>形状</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="画板" transform="translate(-275.000000, -1022.000000)" fill="#358CF5" fill-rule="nonzero">
+            <g id="编组" transform="translate(275.000000, 1022.000000)">
+                <path d="M10.0022383,0 C4.5029105,0 0,4.47380168 0,10.0022383 C0,15.5015661 4.47156254,20.0022375 10,20.0022375 C15.5284358,20.0022375 20,15.5306749 20,10.0022383 C20.0022375,4.5029105 15.5306749,0 10.0022383,0 L10.0022383,0 Z M14.0573208,10.4164792 L7.96462092,13.931929 C7.72503294,14.0707556 7.42722732,13.8983419 7.42722732,13.6206885 L7.42722732,6.58754983 C7.42722732,6.31213561 7.72503294,6.13972183 7.96462092,6.27630937 L14.0573208,9.79399828 C14.2946696,9.93282496 14.2946696,10.2776525 14.0573208,10.4164792 Z" id="形状"></path>
+            </g>
+        </g>
+    </g>
+</symbol><symbol viewBox="0 0 20 20" id="jk-video-icon-stop">
+    <title>视频内操作按钮-暂停-未点击</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="画板" transform="translate(-273.000000, -992.000000)" fill="#358CF5" fill-rule="nonzero">
+            <g id="视频内操作按钮-暂停-未点击" transform="translate(273.000000, 992.000000)">
+                <path d="M10,0 C15.5228475,0 20,4.4771525 20,10 C20,15.5228475 15.5228475,20 10,20 C4.4771525,20 0,15.5228475 0,10 C0,4.4771525 4.4771525,0 10,0 Z M8.75,6.25 L6.25,6.25 L6.25,13.75 L8.75,13.75 L8.75,6.25 Z M13.75,6.25 L11.25,6.25 L11.25,13.75 L13.75,13.75 L13.75,6.25 Z" id="暂停_icon"></path>
+            </g>
+        </g>
+    </g>
+</symbol><symbol id="jk-video-icon-view1"></symbol><symbol id="jk-video-icon-view16"></symbol><symbol id="jk-video-icon-view4"></symbol><symbol id="jk-video-icon-view6"></symbol><symbol id="jk-video-icon-view9"></symbol><symbol id="jk-video-icon-viewCustom"></symbol></svg>

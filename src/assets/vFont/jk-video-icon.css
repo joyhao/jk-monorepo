@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "jk-video-icon";
+  src: url('jk-video-icon.eot?t=1754378112312'); /* IE9*/
+  src: url('jk-video-icon.eot?t=1754378112312#iefix') format('embedded-opentype') /* IE6-IE8 */,
+  url('jk-video-icon.woff2?t=1754378112312') format('woff2'),
+  url('jk-video-icon.woff?t=1754378112312') format('woff'),
+  url('jk-video-icon.ttf?t=1754378112312') format('truetype'),
+  url('jk-video-icon.svg?t=1754378112312') format('svg');
+}
+
+[class^="jk-video-icon-"], [class*=" jk-video-icon-"] {
+  font-family: 'jk-video-icon' !important;
+  font-style:normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+.jk-video-icon-start::before { content: "\ea01"; }
+.jk-video-icon-stop::before { content: "\ea02"; }
+.jk-video-icon-view1::before { content: "\ea03"; }
+.jk-video-icon-view16::before { content: "\ea04"; }
+.jk-video-icon-view4::before { content: "\ea05"; }
+.jk-video-icon-view6::before { content: "\ea06"; }
+.jk-video-icon-view9::before { content: "\ea07"; }
+.jk-video-icon-viewCustom::before { content: "\ea08"; }
+
+

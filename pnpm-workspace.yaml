@@ -1,0 +1,11 @@
+packages:
+  # 所有项目
+  - "src/project/*"
+  # 工具组件
+  - "src/components/**"
+  # axios 封装
+  - "src/api/**"
+  # 工具函数
+  - "src/utils/**"
+  # 资源
+  - "src/assets/**"

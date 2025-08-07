@@ -1,0 +1,39 @@
+{
+  "name": "@jn/main",
+  "private": true,
+  "version": "0.0.2",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/jn-main.umd.cjs",
+  "module": "./dist/jn-main.js",
+  "exports": {
+    ".": {
+      "types": "./dist/main.d.ts",
+      "import": "./dist/jn-main.js",
+      "require": "./dist/jn-main.umd.js"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@jn/assets": "workspace:*",
+    "vue": "^3.5.17"
+  },
+  "devDependencies": {
+    "vite-plugin-style-inject": "^0.0.1",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "@vue/tsconfig": "^0.7.0",
+    "sass": "^1.90.0",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.4",
+    "vite-plugin-dts": "^4.5.4",
+    "vue-tsc": "^2.2.12"
+  }
+}
